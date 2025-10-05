@@ -1,5 +1,7 @@
 # Musify — AI Music Blueprint Studio
 
+Visit the app here: https://musify-1qsl7xtd5-vans-projects-e37cab04.vercel.app/
+
 Musify is a web experience where musicians, producers, and creative technologists can sketch bold music concepts with help from Google's Gemini. Describe the mood, sonic palette, and the story you want to tell; Musify returns a full creative deck with playlist seeds, lyric fragments, staging ideas, and next experiments.
 
 ## ✨ Features
